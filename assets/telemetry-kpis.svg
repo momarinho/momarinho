@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 112" width="100%" role="img" aria-label="Production Telemetry KPIs">
+  <defs>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      @keyframes pulseKpi {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dot {
+        animation: pulseKpi 2.2s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="112" rx="10" fill="#090B12"/>
+
+  <!-- Card 1 -->
+  <g transform="translate(8, 8)">
+    <rect width="218" height="96" rx="8" fill="#0D101B" stroke="#1A2038" stroke-width="1.2"/>
+    <rect width="218" height="3" rx="1.5" fill="#9ECE6A"/>
+    <circle cx="16" cy="20" r="3" fill="#9ECE6A" class="dot"/>
+    <text x="26" y="23" class="mono" font-size="10" font-weight="700" fill="#565F89">CIVIC PRODUCTION</text>
+    <text x="16" y="57" class="mono" font-size="24" font-weight="800" fill="#9ECE6A">40,000+</text>
+    <text x="16" y="79" class="mono" font-size="10.5" fill="#C0CAF5">Citizens · Laravel &amp; PG GIN</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(236, 8)">
+    <rect width="218" height="96" rx="8" fill="#0D101B" stroke="#1A2038" stroke-width="1.2"/>
+    <rect width="218" height="3" rx="1.5" fill="#7AA2F7"/>
+    <circle cx="16" cy="20" r="3" fill="#7AA2F7" class="dot"/>
+    <text x="26" y="23" class="mono" font-size="10" font-weight="700" fill="#565F89">PYTHON AUTOMATION</text>
+    <text x="16" y="57" class="mono" font-size="24" font-weight="800" fill="#7AA2F7">3h → 10m</text>
+    <text x="16" y="79" class="mono" font-size="10.5" fill="#C0CAF5">Real workflow speed (-94%)</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(464, 8)">
+    <rect width="218" height="96" rx="8" fill="#0D101B" stroke="#1A2038" stroke-width="1.2"/>
+    <rect width="218" height="3" rx="1.5" fill="#7DCFFF"/>
+    <circle cx="16" cy="20" r="3" fill="#7DCFFF" class="dot"/>
+    <text x="26" y="23" class="mono" font-size="10" font-weight="700" fill="#565F89">AUTOMATED QA &amp; CI</text>
+    <text x="16" y="57" class="mono" font-size="24" font-weight="800" fill="#7DCFFF">E2E + CI</text>
+    <text x="16" y="79" class="mono" font-size="10.5" fill="#C0CAF5">Playwright · Pytest · Trivy</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(692, 8)">
+    <rect width="220" height="96" rx="8" fill="#0D101B" stroke="#1A2038" stroke-width="1.2"/>
+    <rect width="220" height="3" rx="1.5" fill="#E0AF68"/>
+    <circle cx="16" cy="20" r="3" fill="#E0AF68" class="dot"/>
+    <text x="26" y="23" class="mono" font-size="10" font-weight="700" fill="#565F89">CERTIFIED &amp; GLOBAL</text>
+    <text x="16" y="57" class="mono" font-size="24" font-weight="800" fill="#E0AF68">300h · C2</text>
+    <text x="16" y="79" class="mono" font-size="10.5" fill="#C0CAF5">Python Dev Cert · Fluent EN</text>
+  </g>
+</svg>

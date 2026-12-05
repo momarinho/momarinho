@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="100%" role="img" aria-label="Mateus Marinho - Tokyo CRT Terminal Profile">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B12"/>
+      <stop offset="100%" stop-color="#0D101B"/>
+    </linearGradient>
+    <linearGradient id="archGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DCFFF"/>
+      <stop offset="100%" stop-color="#7AA2F7"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#7AA2F7" opacity="0.045"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .cursor {
+        animation: blink 1.05s infinite;
+      }
+      .pulse {
+        animation: pulseDot 2s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Bezel -->
+  <rect x="2" y="2" width="916" height="336" rx="12" fill="url(#bgGrad)" stroke="#1A2038" stroke-width="2"/>
+  <rect x="2" y="2" width="916" height="336" rx="12" fill="url(#scanlines)"/>
+
+  <!-- Window Titlebar -->
+  <path d="M2 14 Q2 2 14 2 L906 2 Q918 2 918 14 L918 38 L2 38 Z" fill="#10131C"/>
+  <line x1="2" y1="38" x2="918" y2="38" stroke="#1A2038" stroke-width="1.5"/>
+
+  <!-- Traffic Light Dots -->
+  <circle cx="24" cy="20" r="5.5" fill="#F7768E"/>
+  <circle cx="43" cy="20" r="5.5" fill="#E0AF68"/>
+  <circle cx="62" cy="20" r="5.5" fill="#9ECE6A"/>
+
+  <!-- Titlebar Label -->
+  <text x="460" y="24" text-anchor="middle" class="mono" font-size="12" fill="#565F89" font-weight="600">
+    mateus@archlinux — zsh — ttyS0 // TOKYO-CRT
+  </text>
+
+  <!-- Status Badge -->
+  <rect x="782" y="10" width="120" height="20" rx="4" fill="#111524" stroke="#9ECE6A" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="795" cy="20" r="3.5" fill="#9ECE6A" class="pulse"/>
+  <text x="805" y="24" class="mono" font-size="10.5" font-weight="700" fill="#9ECE6A">SYS :: ONLINE</text>
+
+  <!-- Left Column: Vector Arch Emblem + Prompt Tag -->
+  <g transform="translate(48, 66)">
+    <rect x="-16" y="-8" width="194" height="216" rx="8" fill="#111524" fill-opacity="0.55" stroke="#1A2038" stroke-width="1"/>
+    <!-- Stylized Arch Mountain Polygon -->
+    <path d="M81 18 C75 34 71 45 64 59 C69 64 74 68 83 74 C73 70 67 66 62 62 C52 82 38 110 15 150 C37 137 54 130 69 127 C68 123 68 119 68 114 L68 112 C69 100 75 91 82 91 C89 91 94 100 94 113 C94 118 94 123 93 127 C108 130 125 137 147 150 C142 142 138 135 135 128 C128 123 122 117 109 110 C118 112 124 115 129 118 C100 66 96 55 81 18 Z"
+          fill="url(#archGrad)" filter="url(#glow)"/>
+    <text x="81" y="176" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#7DCFFF">ARCH LINUX x86_64</text>
+    <text x="81" y="193" text-anchor="middle" class="mono" font-size="10" fill="#565F89">KERNEL :: 2026.PROD</text>
+  </g>
+
+  <!-- Right Column: Neofetch Dossier -->
+  <g transform="translate(268, 68)">
+    <text x="0" y="10" class="mono" font-size="13" fill="#9ECE6A" font-weight="700">
+      mateus<tspan fill="#565F89">@</tspan><tspan fill="#7AA2F7">archlinux</tspan>
+      <tspan fill="#565F89" dx="12">~/portfolio (main)</tspan>
+    </text>
+    <line x1="0" y1="22" x2="612" y2="22" stroke="#1A2038" stroke-width="1.2"/>
+
+    <text x="0" y="45" class="mono" font-size="16" font-weight="800" fill="#E0E8FF">
+      MATEUS MARINHO <tspan fill="#7AA2F7" font-size="12.5" font-weight="600">// Software Engineer</tspan>
+    </text>
+
+    <text x="0" y="70" class="mono" font-size="12.5" font-weight="700" fill="#7AA2F7">Focus</text>
+    <text x="68" y="70" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> Backend, Full Stack Web &amp; Applied AI</text>
+
+    <text x="0" y="92" class="mono" font-size="12.5" font-weight="700" fill="#7DCFFF">Back-End</text>
+    <text x="68" y="92" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> Python 3.13 (FastAPI) · PHP 8+ (Laravel 12) · Go (Fiber)</text>
+
+    <text x="0" y="114" class="mono" font-size="12.5" font-weight="700" fill="#9ECE6A">Data</text>
+    <text x="68" y="114" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> PostgreSQL (GIN/FTS/ACID) · MySQL · SQLite WAL</text>
+
+    <text x="0" y="136" class="mono" font-size="12.5" font-weight="700" fill="#BB9AF7">UI/Tests</text>
+    <text x="68" y="136" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> React · TypeScript · Inertia v2 · Playwright E2E · Pytest</text>
+
+    <text x="0" y="158" class="mono" font-size="12.5" font-weight="700" fill="#E0AF68">Infra/AI</text>
+    <text x="68" y="158" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> Docker · Linux · GitHub Actions + Trivy · Hybrid RAG (BM25+RRF)</text>
+
+    <text x="0" y="180" class="mono" font-size="12.5" font-weight="700" fill="#F7768E">Certs</text>
+    <text x="68" y="180" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> freeCodeCamp Python Dev (300h, Dec 2026) · English C2 · ADS 2027</text>
+
+    <text x="0" y="202" class="mono" font-size="12.5" font-weight="700" fill="#7AA2F7">Base</text>
+    <text x="68" y="202" class="mono" font-size="12.5" fill="#C0CAF5"><tspan fill="#565F89" font-weight="700">:</tspan> Cabo Frio / Rio de Janeiro, RJ (UTC-3) · Remote &amp; Hybrid RJ</text>
+  </g>
+
+  <!-- Interactive Prompt Footer -->
+  <line x1="20" y1="296" x2="900" y2="296" stroke="#1A2038" stroke-width="1"/>
+  <text x="32" y="319" class="mono" font-size="12.5" fill="#9ECE6A" font-weight="700">
+    ~ ❯ <tspan fill="#E0E8FF" font-weight="500">./launch --hud https://portfoliomomarinho.vercel.app</tspan>
+  </text>
+  <rect x="462" y="307" width="8.5" height="15" fill="#7AA2F7" class="cursor"/>
+</svg>

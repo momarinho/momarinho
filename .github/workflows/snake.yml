@@ -1,0 +1,37 @@
+name: Generate Tokyo Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout momarinho/momarinho
+        uses: actions/checkout@v4
+
+      - name: Generate Tokyo Night Snake SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/tokyo-snake.svg?color_snake=#7AA2F7&color_dots=#161B2E,#243763,#3D5CA8,#7AA2F7,#7DCFFF
+            dist/tokyo-snake-dark.svg?palette=github-dark&color_snake=#7AA2F7&color_dots=#111524,#1F335E,#3B5CA8,#7AA2F7,#7DCFFF
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
