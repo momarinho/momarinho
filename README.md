@@ -1,198 +1,171 @@
 <div align="center">
-
-  <!-- RETRO ARCADE TYPING HEADER -->
-  <a href="https://github.com/momarinho">
-    <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=19&pause=1000&color=6366F1&center=true&vCenter=true&width=780&height=50&lines=%3E+MATEUS+MARINHO+_%3B%3C+SOFTWARE+ENGINEER+%2F%3E%3B%5B+BIOS+POST+OK+%E2%80%A2+SYSTEM+READY+%5D%3B1+ENGINEER+READY+%E2%80%A2+LVL+27" alt="Mateus Marinho Arcade Header" />
+  <a href="https://portfoliomomarinho.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1200&color=33FF66&center=true&vCenter=true&width=820&height=46&lines=%24+mateus%40archlinux%3A~%24+.%2Fwhoami+--full;BACKEND+%C2%B7+FULL+STACK+%C2%B7+APPLIED+AI+ENGINEER;PYTHON+%C2%B7+PHP+LARAVEL+12+%C2%B7+GO+%C2%B7+POSTGRES%2FMYSQL+%C2%B7+DOCKER" alt="Mateus Marinho Terminal Header" />
   </a>
 
   <p>
-    <code>&gt; HIGH-THROUGHPUT BACKENDS • RESILIENT PIPELINES • DISTRIBUTED NODES</code>
+    <a href="https://portfoliomomarinho.vercel.app"><img src="https://img.shields.io/badge/INTERACTIVE_TTY-PORTFOLIO-33FF66?style=for-the-badge&logo=gnubash&logoColor=030A04&labelColor=030A04" alt="Interactive Portfolio" /></a>
+    <a href="https://linkedin.com/in/momarinho94"><img src="https://img.shields.io/badge/LINKEDIN-MOMARINHO94-1E8A3B?style=for-the-badge&logo=linkedin&logoColor=33FF66&labelColor=030A04" alt="LinkedIn" /></a>
+    <a href="mailto:mateusomarinho@gmail.com"><img src="https://img.shields.io/badge/EMAIL-MATEUSOMARINHO%40GMAIL.COM-1E8A3B?style=for-the-badge&logo=gmail&logoColor=33FF66&labelColor=030A04" alt="Email" /></a>
+    <a href="https://freecodecamp.org/certification/fccf4dc4602-42cd-41f0-a009-820bb3d5c1fd/python-v9"><img src="https://img.shields.io/badge/PYTHON_DEV_CERT-300H_%C2%B7_FREECODECAMP-0B2912?style=for-the-badge&logo=freecodecamp&logoColor=33FF66&labelColor=030A04" alt="Python Developer Certification" /></a>
+    <img src="https://img.shields.io/badge/ENGLISH-C2_FLUENT-0B2912?style=for-the-badge&labelColor=030A04" alt="English C2" />
   </p>
-
-  <p>
-    <a href="https://portfoliomomarinho.vercel.app"><img src="https://img.shields.io/badge/HUD_Portfolio-Vercel-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://linkedin.com/in/momarinho94"><img src="https://img.shields.io/badge/LinkedIn-momarinho94-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:mateusomarinho@gmail.com"><img src="https://img.shields.io/badge/Email-mateusomarinho%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <img src="https://img.shields.io/badge/English_Fluency-C2_Proficient-10B981?style=for-the-badge" alt="English C2" />
-  </p>
-
 </div>
 
 ---
 
-### 🖥️ [0x00] SYSTEM BIOS // POWER-ON SELF-TEST
+### `> cat /etc/motd` — SYSTEM BOOT & DOSSIER
 
 ```text
-╔══════════════════════════════════════════════════════════════════════════════════════╗
-║  MATEUS_OS MODULAR BIOS v2.26 (x86_64) • (C) 2026 MATEUS MARINHO CORP.               ║
-║  SYSTEM DIAGNOSTICS & KERNEL INITIALIZATION SEQUENCE                                 ║
-╠══════════════════════════════════════════════════════════════════════════════════════╣
-║  PROCESSOR   : Go Concurrency Engine / High-Frequency Goroutine Nodes                ║
-║  MEMORY POOL : 65536 KB (Zero-leak runtime • pgxpool connection pooling active)      ║
-║  BASE REGION : Cabo Frio, RJ · Brazil (UTC-3) • Remote-First Distributed       ║
-║  INTERFACE   : Full-Duplex WebSockets 30Hz • HMAC SHA-256 Cryptographic Ingestion    ║
-╟──────────────────────────────────────────────────────────────────────────────────────╢
-║  [ 0.0012s ] KERNEL : Bootstrapping Go Fiber runtime (< 2ms dispatch)       [  OK  ] ║
-║  [ 0.0034s ] ENGINE : RepEngine determinism engine loaded (GZCLP / RPE)     [  OK  ] ║
-║  [ 0.0051s ] PROXY  : Docker socket security filter engaged (/var/run)      [  OK  ] ║
-║  [ 0.0078s ] COMEX  : FlowSync 3-tier pipeline online (Staging-Core-Quar)   [  OK  ] ║
-║  [ 0.0095s ] DB     : PostgreSQL 16 verified (ACID Invariants & GIN Search) [  OK  ] ║
-║  [ 0.0120s ] STATUS : ALL SYSTEMS NOMINAL • 100% OPERATIONAL FOR PRODUCTION WORKLOAD ║
-╚══════════════════════════════════════════════════════════════════════════════════════╝
+MATEUS-BIOS v4.20 (C) 1994-2026 // ARCH LINUX x86_64
+CHECKING SUBSYSTEMS: PYTHON 3.13 [OK]  LARAVEL 12 [OK]  GO [OK]  PG/MYSQL [OK]  DOCKER [OK]
+ESTABLISHING SERIAL LINK ttyS0 @ 2400 BAUD... CONNECTED.
+
+  __  __    _    _____ _____ _   _ ____
+ |  \/  |  / \  |_   _| ____| | | / ___|
+ | |\/| | / _ \   | | |  _| | | | \___ \
+ | |  | |/ ___ \  | | | |___| |_| |___) |
+ |_|  |_/_/   \_\ |_| |_____|\___/|____/  ttyS0
+
++-- DOSSIER: MATEUS MARINHO -----------------------------------------------+
+| ROLE     : Software Engineer · Backend, Full Stack & Applied AI          |
+| STACK    : Python (FastAPI) | PHP (Laravel 12) | Go | React/TS | PG/MySQL|
+| LOCATION : Cabo Frio / Rio de Janeiro, RJ (UTC-3) · Remote & Hybrid RJ   |
+| STATUS   : [ONLINE] Available · ADS (UVA 2025–2027) · English C2         |
++--------------------------------------------------------------------------+
 ```
 
 ---
 
-### 💽 [0x01] SYS_LOG // PRODUCTION ENGINEERING
+### `> cat ~/experience/production.log` — PRODUCTION SYSTEMS
 
 ```text
-┌── [ SYS_LOG // PRODUCTION ENGINEERING EXPERIENCE ] ──────────────────────────────────┐
-│                                                                                      │
-│  ● GOVTECH INFRASTRUCTURE · Prefeitura de Arraial do Cabo                            │
-│    Architected municipal core platforms: containerized publishing pipeline for       │
-│    Diário Oficial (RBAC security, PostgreSQL GIN full-text search) and GTFS-RT       │
-│    urban transit telemetry ingestion.                                                │
-│                                                                                      │
-│  ● DISTRIBUTED & REAL-TIME SYSTEMS                                                   │
-│    Specialized in low-latency Go backends (<2ms), 30Hz WebSocket synchronization,    │
-│    Docker socket security proxies, and resilient integration architectures           │
-│    (idempotency, HMAC SHA-256 verification, staging-to-quarantine pipelines).        │
-│                                                                                      │
-└──────────────────────────────────────────────────────────────────────────────────────┘
++-- PRODUCTION LOG: PREFEITURA DE ARRAIAL DO CABO (2025–PRESENT) ----------+
+|                                                                          |
+| [01] DIÁRIO OFICIAL ELETRÔNICO (PHP / Laravel 12 · React Inertia v2)     |
+|      Municipal official publishing pipeline serving 40k+ citizens.      |
+|      Gotenberg Docker PDF cluster, PostgreSQL GIN FTS & e-MAG / VLibras. |
+|                                                                          |
+| [02] PLATAFORMA e-SIC / LAI & RBAC (Laravel 12 · PostgreSQL & MySQL)     |
+|      Freedom-of-information system with SLA workflows, departmental     |
+|      routing, audit logs, REST APIs, webhooks with retries & ACID locks. |
+|                                                                          |
+| [03] URBAN TRANSIT GIS (React · Inertia.js · Leaflet · GTFS-Realtime)    |
+|      Real-time municipal fleet tracking & KML/KMZ route geometry parser.|
+|                                                                          |
+| [PREV] PYTHON WORKFLOW AUTOMATION (May 2025 – Feb 2026)                  |
+|      Automated spreadsheet & operational data pipelines in Python       |
+|      (3h manual routine -> <10m), leading to internal promotion to SWE.  |
+|                                                                          |
++--------------------------------------------------------------------------+
 ```
 
 ---
 
-### 🕹️ [0x02] ARCHITECTURE SELECT // MOUNTED MODULES
+### `> ls -la ~/projects/` — PUBLIC REPOSITORIES
 
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center"><a href="https://github.com/momarinho/repengine">🏋️ [MOD_01] RepEngine</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Go_Fiber-00ADD8?style=flat-square&logo=go&logoColor=white" />
-        <img src="https://img.shields.io/badge/Svelte_5_Runes-FF3E00?style=flat-square&logo=svelte&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      <h3><a href="https://github.com/momarinho/python-terminal-quest">[01] python-terminal-quest</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Python_3.13-0B2912?style=flat-square&logo=python&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/FastAPI-0B2912?style=flat-square&logo=fastapi&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/React_%2B_TS-0B2912?style=flat-square&logo=react&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/Pytest_%2B_CI-0B2912?style=flat-square&logo=githubactions&logoColor=33FF66" />
       </p>
-      <p><strong>Deterministic Workout Execution & Audit Engine</strong></p>
+      <p><strong>Interactive Engineering Workspace & Hybrid RAG Oracle</strong></p>
       <ul>
-        <li>Sub-2ms response latency with Go Fiber v2 and <code>pgxpool</code> connection pooling.</li>
-        <li>Deterministic state engine for workout progression (GZCLP, Double Progression, RIR/RPE).</li>
-        <li>Automated CI/CD via GitHub Container Registry (GHCR) and zero-downtime production deployments.</li>
-        <li>Hardened edge with Nginx rate-limiting, scanner mitigation, and Prometheus/Grafana metrics.</li>
+        <li>FastAPI + React/TypeScript (Monaco IDE) platform with 77 stages and isolated <code>pytest</code> + Ruff AST grader.</li>
+        <li>Hybrid RAG engine (Okapi BM25 + dense vectors via RRF) with Zero-Leak & PII redaction guardrails.</li>
+        <li>Automated <code>pytest</code>, <code>mypy</code>, <code>ruff</code>, and <code>tsc</code> verification via GitHub Actions CI.</li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/momarinho/repengine"><strong>Explore Repository & Architecture →</strong></a>
-      </p>
+      <p><a href="https://github.com/momarinho/python-terminal-quest"><code>cat python-terminal-quest →</code></a></p>
     </td>
     <td width="50%">
-      <h3 align="center"><a href="https://github.com/momarinho/container-manager">🐳 [MOD_02] ContainerMaster</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Go_Services-00ADD8?style=flat-square&logo=go&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <h3><a href="https://github.com/momarinho/repengine">[02] repengine</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Go_Fiber-0B2912?style=flat-square&logo=go&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0B2912?style=flat-square&logo=postgresql&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/Playwright_E2E-0B2912?style=flat-square&logo=playwright&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/Docker_%2B_CI-0B2912?style=flat-square&logo=docker&logoColor=33FF66" />
       </p>
-      <p><strong>Multi-Platform Docker Orchestration & Real-Time Telemetry</strong></p>
+      <p><strong>API-First Workout Engine & End-to-End Suite</strong></p>
       <ul>
-        <li>Polyglot architecture: FastAPI backend + Go Security Proxy + Go Metrics Daemon.</li>
-        <li>Custom reverse proxy in Go filtering <code>/var/run/docker.sock</code> to prevent privilege escalation.</li>
-        <li>High-throughput metric extraction using native Go concurrency (goroutines & channels).</li>
-        <li>Universal client (Web, Android, iOS) with real-time log streaming and interactive terminal over WebSockets.</li>
+        <li>Go (Fiber v2) REST API + PostgreSQL persistence and interactive OpenAPI/Swagger specs.</li>
+        <li>Reactive SvelteKit/TypeScript frontend studio paired with Flutter mobile client.</li>
+        <li>Automated unit/integration suites (<code>go test</code>, <code>tsx</code>), Playwright E2E, and GitHub Actions CI/CD.</li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/momarinho/container-manager"><strong>Explore Repository & Architecture →</strong></a>
-      </p>
+      <p><a href="https://github.com/momarinho/repengine"><code>cat repengine →</code></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center"><a href="https://github.com/momarinho/asteroids">🚀 [MOD_03] Asteroids Server</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Go_Backend-00ADD8?style=flat-square&logo=go&logoColor=white" />
-        <img src="https://img.shields.io/badge/WebSockets-FF6600?style=flat-square" />
-        <img src="https://img.shields.io/badge/Cross_Platform-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <h3><a href="https://github.com/momarinho/container-manager">[03] container-manager</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-0B2912?style=flat-square&logo=fastapi&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/Docker_SDK-0B2912?style=flat-square&logo=docker&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/WebSockets_PTY-0B2912?style=flat-square" />
+        <img src="https://img.shields.io/badge/Trivy_CI%2FCD-0B2912?style=flat-square&logo=githubactions&logoColor=33FF66" />
       </p>
-      <p><strong>Authoritative 30 Hz Multiplayer Game Server</strong></p>
+      <p><strong>Docker Orchestration, PTY Terminal & Security CI/CD</strong></p>
       <ul>
-        <li>Authoritative game simulation tick running in Go with high-frequency Goroutines.</li>
-        <li>Concurrent state synchronization over low-latency binary WebSockets.</li>
-        <li>Client reconciliation and delta state broadcasting for multi-client physics simulation.</li>
+        <li>Python (FastAPI) backend connected to Docker Engine SDK with JWT token rotation.</li>
+        <li>Live container log streaming and bidirectional interactive PTY terminal via WebSockets.</li>
+        <li>11 <code>unittest</code> backend test suites + GitHub Actions CI/CD with Ruff lint and Trivy vulnerability scan.</li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/momarinho/asteroids"><strong>Explore Repository & Architecture →</strong></a>
-      </p>
+      <p><a href="https://github.com/momarinho/container-manager"><code>cat container-manager →</code></a></p>
     </td>
     <td width="50%">
-      <h3 align="center"><a href="https://github.com/momarinho/flowsync">🚢 [MOD_04] FlowSync Engine</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL_16-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+      <h3><a href="https://github.com/momarinho/void-protocol">[04] void-protocol</a> &amp; <a href="https://github.com/momarinho/cat_diet_planner">[05] cat_diet_planner</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter_%2B_Flame-0B2912?style=flat-square&logo=flutter&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/Go_%2B_SQLite-0B2912?style=flat-square&logo=go&logoColor=33FF66" />
+        <img src="https://img.shields.io/badge/HMAC--SHA256-0B2912?style=flat-square" />
+        <img src="https://img.shields.io/badge/280_Tests-0B2912?style=flat-square" />
       </p>
-      <p><strong>Resilient Comex Ingestion & Integration Engine</strong></p>
+      <p><strong>Cross-Platform Engines, Cryptographic Sync & Offline-First</strong></p>
       <ul>
-        <li>3-Tier pipeline (Staging ➔ Core ➔ Quarantine) preventing operational database contamination.</li>
-        <li>HMAC SHA-256 cryptographic webhook verification and strict idempotency handling.</li>
-        <li>Strict domain contracts (ISO 6346 container validation, UN/LOCODE) with Pydantic v2.</li>
-        <li>Automated quarantine alerting integration via n8n low-code workflows.</li>
+        <li><strong>Void Protocol:</strong> 60 FPS Zero-GC Flame engine + Go/SQLite service with HMAC-SHA256 integrity & 280 tests (<a href="https://momarinho.github.io/void-protocol/">Live ↗</a>).</li>
+        <li><strong>CatDiet Planner:</strong> Offline-first veterinary nutrition app in Flutter/Riverpod/Hive DB with rollback audit log (<a href="https://cat-diet-planner.web.app/">Live ↗</a>).</li>
       </ul>
-      <p align="center">
-        <a href="https://github.com/momarinho/flowsync"><strong>Explore Repository & Architecture →</strong></a>
-      </p>
+      <p><a href="https://github.com/momarinho/void-protocol"><code>cat void-protocol →</code></a> · <a href="https://github.com/momarinho/cat_diet_planner"><code>cat cat_diet_planner →</code></a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 💾 [0x03] MEMORY REGISTERS // TECH STACK
+### `> cat /etc/skills.conf` — TECHNICAL MATRIX & CERTIFICATIONS
 
 ```text
-┌───────────────────────┬──────────────────────────────────────────────────────────────┐
-│ REG_00: CORE SYSTEMS  │ Go (Fiber, goroutines, sub-ms), Python (FastAPI, Pydantic v2)│
-│                       │ Node.js/TypeScript, RESTful APIs, WebSockets, HMAC SHA-256   │
-├───────────────────────┼──────────────────────────────────────────────────────────────┤
-│ REG_01: PERSISTENCE   │ PostgreSQL (ACID, GIN, B-Tree, pgxpool, FTS), Redis          │
-├───────────────────────┼──────────────────────────────────────────────────────────────┤
-│ REG_02: ARCHITECTURE  │ Idempotency Locks, Staging-Core-Quarantine, Circuit Breaker  │
-│                       │ Distributed Locks, Event-driven pipelines, Microservices     │
-├───────────────────────┼──────────────────────────────────────────────────────────────┤
-│ REG_03: INFRA & DEVOPS│ Docker, Docker Compose, Linux/Bash, GitHub Actions CI/CD     │
-│                       │ Nginx (Reverse Proxy & Rate-Limiting), Prometheus, Grafana   │
-├───────────────────────┼──────────────────────────────────────────────────────────────┤
-│ REG_04: INTERFACES    │ Svelte 5 (Runes), React, Next.js (SSR), React Native / Expo  │
-└───────────────────────┴──────────────────────────────────────────────────────────────┘
++-- TECHNICAL MATRIX ------------------------------------------------------+
+| BACK-END    [##########] Python 3.13 (FastAPI), PHP 8+ (Laravel 12), Go  |
+| DATABASES   [##########] PostgreSQL (GIN/ACID), MySQL, SQLite, Hive DB   |
+| FRONT-END   [#########-] React, TypeScript, Inertia v2, Next.js, Svelte  |
+| INFRA / CI  [#########-] Docker & Compose, Linux Nativo, GitHub Actions  |
+| AI / TESTS  [#########-] Hybrid RAG (BM25+RRF), SDD, Playwright, Pytest  |
++--------------------------------------------------------------------------+
+| EDUCATION   : ADS — Universidade Veiga de Almeida (2025–2027)            |
+| CERTIFIED   : freeCodeCamp Python Developer (300h, Dec 2026)             |
+|               Google AI Fundamentals · freeCodeCamp Back End & APIs      |
+| LANGUAGES   : Portuguese (Native) · English (Fluent C2)                  |
++--------------------------------------------------------------------------+
 ```
 
 ---
 
-### 📊 [0x04] TELEMETRY // HARDWARE ACTIVITY
+### `> ./telemetry.sh --streak`
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=momarinho&hide_border=true&background=0F172A&ring=6366F1&fire=38BDF8&currStreakLabel=6366F1&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub streak" />
+  <a href="https://portfoliomomarinho.vercel.app">
+    <img src="https://streak-stats.demolab.com?user=momarinho&background=030A04&border=1E8A3B&ring=33FF66&fire=BBFF33&currStreakLabel=33FF66&sideLabels=66FFAA&dates=1E8A3B&currStreakNum=A8FFBD&sideNums=A8FFBD" alt="GitHub Streak" />
+  </a>
 </div>
 
-<br />
-
----
-
-### 🤝 [0x05] COMM LINK // PRESS START TO CO-OP
-
-```text
-$ ./connect --peer=mateus --channel=all --status=ready
-```
-
 <div align="center">
-  <a href="https://linkedin.com/in/momarinho94"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfoliomomarinho.vercel.app"><img src="https://img.shields.io/badge/LIVE_HUD-VERCEL-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:mateusomarinho@gmail.com"><img src="https://img.shields.io/badge/DISPATCH-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</div>
-
-<br />
-
-<div align="center">
-  <i>"Talk is cheap. Show me the code." — Linus Torvalds</i>
+  <br />
+  <a href="https://portfoliomomarinho.vercel.app">
+    <img src="https://img.shields.io/badge/LAUNCH_INTERACTIVE_TERMINAL-PORTFOLIOMOMARINHO.VERCEL.APP-33FF66?style=for-the-badge&logo=linux&logoColor=030A04&labelColor=030A04" alt="Launch Portfolio" />
+  </a>
 </div>
