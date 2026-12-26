@@ -57,69 +57,116 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/momarinho/python-terminal-quest">🧠 [01] python-terminal-quest</a></h4>
+      <h4><a href="https://github.com/momarinho/repengine">⚡ [01] repengine</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Go_Fiber-1A2038?style=flat-square&logo=go&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/PostgreSQL-1A2038?style=flat-square&logo=postgresql&logoColor=7AA2F7" />
+        <img src="https://img.shields.io/badge/SvelteKit_5-1A2038?style=flat-square&logo=svelte&logoColor=E0AF68" />
+        <img src="https://img.shields.io/badge/Flutter-1A2038?style=flat-square&logo=flutter&logoColor=7DCFFF" />
+      </p>
+      <p><strong>API-First Workout Engine, Graph v2 &amp; Offline-First Mobile</strong></p>
+      <ul>
+        <li>Go (Fiber v2) REST backend + Graph Engine v2 &amp; PostgreSQL with OpenAPI/Swagger contracts.</li>
+        <li>SvelteKit 5/TS Web Studio with multi-provider AI (8 providers, BYOK + SSRF-safe server env) &amp; Flutter offline-first app (Drift SQLite/Outbox).</li>
+        <li>Dockerized production deploy, Playwright E2E flows, and GitHub Actions CI/CD.</li>
+      </ul>
+      <a href="https://github.com/momarinho/repengine"><code>inspect repository →</code></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/momarinho/ciel">🎧 [02] ciel</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Go_Zero--CGo-1A2038?style=flat-square&logo=go&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/Bubble_Tea_60FPS-1A2038?style=flat-square&color=BB9AF7&labelColor=1A2038" />
+        <img src="https://img.shields.io/badge/FastAPI_Sidecar-1A2038?style=flat-square&logo=fastapi&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/SQLite_RAG-1A2038?style=flat-square&logo=sqlite&logoColor=7AA2F7" />
+      </p>
+      <p><strong>Terminal Audio Workstation &amp; Applied AI Sidecar</strong></p>
+      <ul>
+        <li>Zero-CGo Go audio pipeline (ring buffer, 60 FPS radix-2 FFT, 10-band EQ, gapless/crossfade) + Bubble Tea TUI, MPRIS &amp; IPC.</li>
+        <li>Local music, YouTube, RSS podcasts, radio &amp; Subsonic with graceful offline degradation.</li>
+        <li>Optional Python FastAPI sidecar: Hybrid RAG (<code>FTS5 BM25</code> + <code>sqlite-vec</code> + RRF), <code>faster-whisper</code> &amp; agentic copilot.</li>
+      </ul>
+      <a href="https://github.com/momarinho/ciel"><code>inspect repository →</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/momarinho/cat-diet-planner">🐾 [03] cat-diet-planner</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/Python_3.13-1A2038?style=flat-square&logo=python&logoColor=7AA2F7" />
+        <img src="https://img.shields.io/badge/FastAPI-1A2038?style=flat-square&logo=fastapi&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/pgvector-1A2038?style=flat-square&logo=postgresql&logoColor=7AA2F7" />
+        <img src="https://img.shields.io/badge/React_19_PWA-1A2038?style=flat-square&logo=react&logoColor=7DCFFF" />
+      </p>
+      <p><strong>Deterministic Applied AI &amp; Feline Nutrition Platform</strong></p>
+      <ul>
+        <li>PostgreSQL 17 + <code>pgvector</code> (HNSW) + bilingual FTS cross-lingual Hybrid RAG grounded in WSAVA/FEDIAF/AAFCO/ASPCA guidelines.</li>
+        <li>6 deterministic tools, numeric grounding &amp; toxicity guardrails, append-only revisions with diff/rollback.</li>
+        <li>React 19/TS mobile-first PWA, 20 automated Evals, Playwright mobile E2E (<code>390×844</code>) &amp; CI.</li>
+      </ul>
+      <a href="https://github.com/momarinho/cat-diet-planner"><code>inspect repository →</code></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/momarinho/python-terminal-quest">🧠 [04] python-terminal-quest</a></h4>
       <p>
         <img src="https://img.shields.io/badge/Python_3.13-1A2038?style=flat-square&logo=python&logoColor=7AA2F7" />
         <img src="https://img.shields.io/badge/FastAPI-1A2038?style=flat-square&logo=fastapi&logoColor=7DCFFF" />
         <img src="https://img.shields.io/badge/React_%2B_TS-1A2038?style=flat-square&logo=react&logoColor=7AA2F7" />
         <img src="https://img.shields.io/badge/Pytest_%2B_CI-1A2038?style=flat-square&logo=githubactions&logoColor=9ECE6A" />
       </p>
-      <p><strong>Engineering Workspace &amp; Hybrid RAG Oracle</strong></p>
+      <p><strong>Applied AI / FDE Workspace &amp; Hybrid RAG Oracle</strong></p>
       <ul>
-        <li>FastAPI + React/TypeScript (Monaco IDE) platform with 77 stages and isolated <code>pytest</code> + Ruff AST grader.</li>
-        <li>Hybrid RAG engine (Okapi BM25 + dense vectors via RRF) with Zero-Leak &amp; PII redaction guardrails.</li>
+        <li>FastAPI + React/TypeScript (Monaco IDE) with <strong>14 modules, 88 FDE stages</strong> &amp; 3 Client Pilot Gates.</li>
+        <li>Sandboxed <code>pytest</code> + Ruff AST grader and Hybrid RAG (Okapi BM25 + dense vectors via RRF) with Zero-Leak &amp; PII redaction guardrails.</li>
         <li>GitHub Actions CI running <code>ruff</code>, <code>mypy</code>, <code>pytest</code>, <code>tsc</code> &amp; frontend build.</li>
       </ul>
       <a href="https://github.com/momarinho/python-terminal-quest"><code>inspect repository →</code></a>
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/momarinho/repengine">⚡ [02] repengine</a></h4>
-      <p>
-        <img src="https://img.shields.io/badge/Go_Fiber-1A2038?style=flat-square&logo=go&logoColor=7DCFFF" />
-        <img src="https://img.shields.io/badge/PostgreSQL-1A2038?style=flat-square&logo=postgresql&logoColor=7AA2F7" />
-        <img src="https://img.shields.io/badge/Playwright_E2E-1A2038?style=flat-square&logo=playwright&logoColor=9ECE6A" />
-        <img src="https://img.shields.io/badge/Docker_%2B_CI%2FCD-1A2038?style=flat-square&logo=docker&logoColor=7AA2F7" />
-      </p>
-      <p><strong>API-First Workout Engine &amp; E2E Test Suite</strong></p>
-      <ul>
-        <li>Go (Fiber v2) REST backend + PostgreSQL schema with OpenAPI/Swagger documentation.</li>
-        <li>Reactive SvelteKit/TypeScript web studio paired with offline-first Flutter mobile client.</li>
-        <li>Unit/integration suites (<code>go test</code>, <code>tsx</code>), Playwright E2E flows, and GitHub Actions CI/CD.</li>
-      </ul>
-      <a href="https://github.com/momarinho/repengine"><code>inspect repository →</code></a>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/momarinho/container-manager">🐳 [03] container-manager</a></h4>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-1A2038?style=flat-square&logo=fastapi&logoColor=7DCFFF" />
-        <img src="https://img.shields.io/badge/Docker_SDK-1A2038?style=flat-square&logo=docker&logoColor=7AA2F7" />
-        <img src="https://img.shields.io/badge/WebSockets_PTY-1A2038?style=flat-square&color=BB9AF7&labelColor=1A2038" />
-        <img src="https://img.shields.io/badge/Trivy_CI%2FCD-1A2038?style=flat-square&logo=githubactions&logoColor=9ECE6A" />
-      </p>
-      <p><strong>Docker Telemetry, PTY Streaming &amp; Security CI</strong></p>
-      <ul>
-        <li>Async Python (FastAPI) daemon connected to host Docker sockets with JWT token rotation.</li>
-        <li>Real-time log streaming and interactive PTY terminal over bidirectional WebSockets.</li>
-        <li>11 backend <code>unittest</code> suites + CI/CD pipelines with Ruff lint and Trivy image scanning.</li>
-      </ul>
-      <a href="https://github.com/momarinho/container-manager"><code>inspect repository →</code></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/momarinho/void-protocol">🎮 [04] void-protocol</a> &amp; <a href="https://github.com/momarinho/cat_diet_planner">🐾 [05] cat_diet_planner</a></h4>
+      <h4><a href="https://github.com/momarinho/void-protocol">🎮 [05] void-protocol</a></h4>
       <p>
         <img src="https://img.shields.io/badge/Flutter_%2B_Flame-1A2038?style=flat-square&logo=flutter&logoColor=7DCFFF" />
         <img src="https://img.shields.io/badge/Go_%2B_SQLite-1A2038?style=flat-square&logo=go&logoColor=7AA2F7" />
         <img src="https://img.shields.io/badge/HMAC--SHA256-1A2038?style=flat-square&color=E0AF68&labelColor=1A2038" />
-        <img src="https://img.shields.io/badge/280_Tests-1A2038?style=flat-square&color=9ECE6A&labelColor=1A2038" />
+        <img src="https://img.shields.io/badge/311_Tests-1A2038?style=flat-square&color=9ECE6A&labelColor=1A2038" />
       </p>
-      <p><strong>60 FPS Engine, Cryptographic Sync &amp; Offline-First</strong></p>
+      <p><strong>60 FPS Zero-GC Engine &amp; Cryptographic Telemetry</strong></p>
       <ul>
-        <li><strong>Void Protocol:</strong> 60 FPS Zero-GC Flame engine + Go/SQLite service with HMAC-SHA256 verification &amp; 280 tests (<a href="https://momarinho.github.io/void-protocol/">Live Demo ↗</a>).</li>
-        <li><strong>CatDiet Planner:</strong> Offline-first nutrition &amp; weight tracking in Flutter/Riverpod/Hive DB with rollback audit log (<a href="https://cat-diet-planner.web.app/">Live App ↗</a>).</li>
+        <li>Space Action-Roguelite locked at 60 FPS with strict Zero-GC render loop &amp; O(1) Entity Registry.</li>
+        <li>Go + SQLite microservice with offline-first sync &amp; HMAC-SHA256 leaderboard verification.</li>
+        <li>311 automated tests across physics, widgets, and static Zero-GC guardrails (<a href="https://momarinho.github.io/void-protocol/">Live Demo ↗</a>).</li>
       </ul>
-      <a href="https://github.com/momarinho/void-protocol"><code>void-protocol →</code></a> · <a href="https://github.com/momarinho/cat_diet_planner"><code>cat_diet_planner →</code></a>
+      <a href="https://github.com/momarinho/void-protocol"><code>inspect repository →</code></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/momarinho/container-manager">🐳 [06] container-manager</a></h4>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-1A2038?style=flat-square&logo=fastapi&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/Go_Proxy_%2B_Agent-1A2038?style=flat-square&logo=go&logoColor=7AA2F7" />
+        <img src="https://img.shields.io/badge/Expo_%2F_RN-1A2038?style=flat-square&logo=react&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/Trivy_CI%2FCD-1A2038?style=flat-square&logo=githubactions&logoColor=9ECE6A" />
+      </p>
+      <p><strong>Polyglot Docker Telemetry, Security Proxy &amp; CLI</strong></p>
+      <ul>
+        <li>FastAPI backend + JWT rotation paired with a <strong>Go Security Socket Proxy</strong> over <code>/var/run/docker.sock</code> &amp; <strong>Go Metrics Agent</strong>.</li>
+        <li>React Native/Expo client (Web/Mobile), Go CLI (<code>cmctl</code> via Cobra) &amp; interactive WebSockets PTY terminal.</li>
+        <li>11 backend <code>unittest</code> suites + CI/CD pipelines with Ruff lint and Trivy image scanning.</li>
+      </ul>
+      <a href="https://github.com/momarinho/container-manager"><code>inspect repository →</code></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/momarinho/omarchy-kde-dock">🖥️ [07] omarchy-kde-dock</a> — Desktop Engineering (Linux / Hyprland / QML)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/QML_%2F_Quickshell-1A2038?style=flat-square&logo=qt&logoColor=9ECE6A" />
+        <img src="https://img.shields.io/badge/Hyprland-1A2038?style=flat-square&logo=linux&logoColor=7DCFFF" />
+        <img src="https://img.shields.io/badge/Omarchy-1A2038?style=flat-square&color=BB9AF7&labelColor=1A2038" />
+        KDE Plasma-style desktop plugin suite for Omarchy/Hyprland: <code>mateus.dock</code> (exclusiveZone, live <code>ScreencopyView</code> previews), <code>mateus.windowmenu</code>, <code>mateus.desktopmenu</code> &amp; <code>mateus.overview</code> with Hot Corner.
+        &nbsp;<a href="https://github.com/momarinho/omarchy-kde-dock"><code>inspect repository →</code></a>
+      </p>
     </td>
   </tr>
 </table>
@@ -143,23 +190,23 @@
     </tr>
     <tr>
       <td><strong>Back-End</strong></td>
-      <td>Python 3.13 (FastAPI, Pydantic) · PHP 8+ (Laravel 12) · Go (Fiber v2) · REST APIs · WebSockets PTY · Webhooks &amp; ACID</td>
+      <td>Python 3.13 (FastAPI, Pydantic v2, SQLAlchemy) · PHP 8+ (Laravel 12) · Go (Fiber v2, Bubble Tea, Cobra) · REST APIs · WebSockets PTY · Webhooks &amp; ACID</td>
     </tr>
     <tr>
       <td><strong>Databases</strong></td>
-      <td>PostgreSQL (GIN FTS, ACID, Constraints) · MySQL · SQLite WAL · Hive DB</td>
+      <td>PostgreSQL 17 (GIN FTS, <code>pgvector</code> HNSW, ACID) · MySQL · SQLite WAL (FTS5, <code>sqlite-vec</code>)</td>
     </tr>
     <tr>
       <td><strong>Front-End &amp; Mobile</strong></td>
-      <td>React · TypeScript · Inertia.js v2 · Next.js · SvelteKit · Tailwind CSS · Flutter / Dart</td>
+      <td>React 19 · TypeScript · Inertia.js v2 · Next.js · SvelteKit 5 · Tailwind CSS · Flutter / Dart · React Native / Expo · PWA</td>
     </tr>
     <tr>
       <td><strong>Applied AI &amp; QA</strong></td>
-      <td>Hybrid RAG (BM25 + RRF) · Guardrails (Zero-Leak / PII / AST) · Spec-Driven Development · Playwright E2E · Pytest · Unittest · Go Test</td>
+      <td>Hybrid RAG (BM25 + Vector RRF) · Deterministic Tool Calling · Guardrails (Zero-Leak / PII / AST / Grounding) · Automated Evals · Playwright E2E · Pytest · Go Test</td>
     </tr>
     <tr>
-      <td><strong>Infra &amp; Certs</strong></td>
-      <td>Docker &amp; Compose · Arch / Debian Linux · GitHub Actions CI/CD · Trivy · <a href="https://freecodecamp.org/certification/fccf4dc4602-42cd-41f0-a009-820bb3d5c1fd/python-v9">freeCodeCamp Python Dev (300h)</a> · ADS (UVA 2025–2027)</td>
+      <td><strong>Infra, Desktop &amp; Certs</strong></td>
+      <td>Docker &amp; Compose · Arch / Debian Linux · Hyprland / QML · GitHub Actions CI/CD · Trivy · <a href="https://freecodecamp.org/certification/fccf4dc4602-42cd-41f0-a009-820bb3d5c1fd/python-v9">freeCodeCamp Python Dev (300h)</a> · ADS (UVA 2025–2027)</td>
     </tr>
   </table>
 
